@@ -1,0 +1,3 @@
+Why _Another_ Build Tool?
+
+The last several years have seen a number of .NET task runners being developed. Some of the most well known are [Cake](https://github.com/cake-build/cake), [Fake](https://github.com/fsharp/FAKE), and [PSake](https://github.com/psake/psake). Although they are all generic task runners, they are all geared towards performing build-related tasks; and they all provide certain advantages over [MSBuild](https://github.com/Microsoft/msbuild), which has been the standard "task runner" / build tool for .NET since its release in 2005. So if these other tools already exist, why do we need another one?
