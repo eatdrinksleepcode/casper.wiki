@@ -2,6 +2,13 @@
 
 The last several years have seen a number of .NET task runners being developed. Some of the most well known are [Cake](https://github.com/cake-build/cake), [Fake](https://github.com/fsharp/FAKE), and [PSake](https://github.com/psake/psake). Although they are all generic task runners, they are all geared towards performing build-related tasks; and they all provide certain advantages over [MSBuild](https://github.com/Microsoft/msbuild), which has been the standard "task runner" / build tool for .NET since its release in 2005. So if these other tools already exist, why do we need another one?
 
+###Efficiency###
+
+The primary goal of Casper that sets it apart from other tools is _efficiency at scale_. Developers working on large code bases still need to be able to work quickly. Casper enables this efficiency by _doing as little work as possible_ to achieve the goals of the developer. There are two primary aspects to this:
+
+* Giving the developer the ability to specify at a very granular level exactly what needs to be done (see [[Features: Project-Aware]])
+* Recognizing when work that has already been done does not need to be done again (see [[Features: Incremental Build]])
+
 ###MSBuild###
 
 All of the existing build tools for .NET ultimately delegate the responsibility for the actual compilation to MSBuild. This means that they are still dependent on the MSBuild tool chain, including *proj files, which in turn means that the build script is essentially divided into the MSBuild and non-MSBuild components. This is undesirable for many reasons.
