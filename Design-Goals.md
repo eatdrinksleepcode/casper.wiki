@@ -9,8 +9,8 @@ The primary goal of Casper that sets it apart from other tools is _efficiency at
 * Giving the developer the ability to specify at a very granular level exactly what needs to be done (see [[Features: Project-Aware]])
 * Recognizing when work that has already been done does not need to be done again (see [[Features: Incremental Build]])
 
-###MSBuild###
+###Independence from MSBuild###
 
-All of the existing build tools for .NET ultimately delegate the responsibility for the actual compilation to MSBuild. This means that they are still dependent on the MSBuild tool chain, including *proj files, which in turn means that the build script is essentially divided into the MSBuild and non-MSBuild components. This is undesirable for many reasons.
+All of the existing build tools for .NET ultimately delegate the responsibility for the actual compilation to MSBuild. This means that they are still dependent on the MSBuild tool chain (including *proj files), and it also means that the build script is essentially divided into the MSBuild and non-MSBuild components. This is undesirable for many reasons.
 
-Casper will ultimately __not delegate to MSBuild for compilation__ (or any other build tasks). This is a significant undertaking, given that so much of the .NET tooling is bound up in MSBuild. But the benefits justify the effort.
+Casper will ultimately __not delegate to MSBuild for compilation__ (or any other build tasks; see [[Features: Direct Compilation]]). This is a significant undertaking, given that so much of the .NET tooling is bound up in MSBuild. But the benefits justify the effort.
